@@ -1,0 +1,82 @@
+[33mcommit be337c99198c40efbcc6742bc0dbd0d86daeee21[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmodule/selectmany[m[33m)[m
+Author: aKoranteng <akoranteng@msn.com>
+Date:   Mon Oct 27 14:26:19 2025 -0400
+
+    Added SelectMany module with LINQ and nested queries
+
+[33mcommit ecefa2f9acc422b32bc8de51c245407fa54d0771[m[33m ([m[1;31morigin/SortFeatures[m[33m, [m[1;32mSortFeatures[m[33m)[m
+Author: aKoranteng <akoranteng@msn.com>
+Date:   Mon Oct 20 09:27:26 2025 -0400
+
+    Add LINQ sorting snippets and README documentation
+
+[33mcommit 0f668590810d7187e39e707250aea4fce8a00c3f[m[33m ([m[1;31morigin/JoinsProjections[m[33m, [m[1;32mJoinsProjections[m[33m)[m
+Author: aKoranteng <akoranteng@msn.com>
+Date:   Wed Oct 15 15:04:56 2025 -0400
+
+    Add JoinsProjections LINQPad snippets and README
+
+[33mcommit 5020d4f763a5b7c69ac93e62591a29a45dec8cce[m[33m ([m[1;31morigin/DateCalcs[m[33m, [m[1;32mDateCalcs[m[33m)[m
+Author: aKoranteng <akoranteng@msn.com>
+Date:   Tue Oct 14 09:37:41 2025 -0400
+
+    Add DateCalcs LINQPad snippets and README
+
+[33mcommit cc839bee74fc4326ba883921e0d21226b6e79fd4[m[33m ([m[1;31morigin/stringFunctions-queries[m[33m, [m[1;32mstringFunctions-queries[m[33m, [m[1;32mcheckout[m[33m)[m
+Author: aKoranteng <akoranteng@msn.com>
+Date:   Mon Oct 13 15:37:07 2025 -0400
+
+    Add string manipulation LINQPad snippets and README
+
+[33mcommit 53317acb6612e4238ebe92a35e04ad0be227e3dd[m
+Author: aKoranteng <akoranteng@msn.com>
+Date:   Sun Oct 12 15:29:41 2025 -0400
+
+    added string functions quries
+
+[33mcommit eb10678a303b20fc2f5eaf67f580ed6367648121[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32mstringManipulation-queries[m[33m, [m[1;32mmain[m[33m)[m
+Merge: e3a7a48 d8c4e2d
+Author: aKoranteng <akoranteng@msn.com>
+Date:   Tue Sep 23 15:06:45 2025 -0400
+
+    Merge branch 'main' of https://github.com/akoranteng/LinqPad-snippet-library
+
+[33mcommit e3a7a48e8283b45b75d0599c2b506fcaab03a0c0[m[33m ([m[1;31morigin/master[m[33m)[m
+Author: aKoranteng <akoranteng@msn.com>
+Date:   Tue Sep 23 14:35:38 2025 -0400
+
+    Stage and commit SequenceManipulation LINQPad snippets
+
+[33mcommit d8c4e2dd19edf84a178d71fdea60ba7fc7c4dad0[m
+Author: aKoranteng <akoranteng@msn.com>
+Date:   Mon Sep 22 08:28:34 2025 -0400
+
+    Update READMe
+    
+    Added detailed feature description of README file.
+
+[33mcommit 462d6a65f38767ca440aaed9c30fc6eefd23c2d1[m
+Author: aKoranteng <akoranteng@msn.com>
+Date:   Sun Sep 21 16:39:54 2025 -0400
+
+    Update READMe to show enhanced features
+
+[33mcommit 3891a9b38fc4831e706ab766273ff0dbd1b3c7ee[m
+Author: aKoranteng <akoranteng@msn.com>
+Date:   Fri Sep 19 14:50:07 2025 -0400
+
+    Updated README.md file
+    
+    Adde more discovery and feature descriptions
+
+[33mcommit c2150c1933bd000506cde74eb0ee18cb1f8ab7d3[m
+Author: aKoranteng <akoranteng@msn.com>
+Date:   Fri Sep 19 14:00:06 2025 -0400
+
+    Add files via upload
+
+[33mcommit b5c90d4301d8ef24d567e1e35f20d5b876b4d5ec[m
+Author: aKoranteng <akoranteng@msn.com>
+Date:   Fri Sep 19 13:57:45 2025 -0400
+
+    Create README.md file
